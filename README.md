@@ -1,5 +1,10 @@
 # PDF Text Extractor
 
+[![Python Version](https://img.shields.io/badge/python-3.7%2B-blue)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![GitHub Stars](https://img.shields.io/github/stars/chiavegatti/pdf-text-extractor?style=social)](https://github.com/chiavegatti/pdf-text-extractor)
+[![GitHub Issues](https://img.shields.io/github/issues/chiavegatti/pdf-text-extractor)](https://github.com/chiavegatti/pdf-text-extractor/issues)
+
 A modern, robust Python tool for extracting text from PDF files and sanitizing text output with an intuitive CLI interface.
 
 ## 🚀 Features
@@ -25,7 +30,7 @@ A modern, robust Python tool for extracting text from PDF files and sanitizing t
 
 1. Clone this repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/chiavegatti/pdf-text-extractor.git
 cd pdf-text-extractor
 ```
 
